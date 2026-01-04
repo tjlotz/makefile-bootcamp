@@ -1,0 +1,23 @@
+# Makefiles
+- Makefiles are made as a file with the name "Makefile" without an extension
+- 
+
+# Compilation
+- 
+
+# Targets
+Targets are names for operations that you want to assign. Target names
+are not reserved words. 
+
+Common targets include:
+- build   : compile the program
+- execute : execute the program
+- clean   : remove the output of other targets
+
+# "Make" Command
+Make is an executable that is called in the terminal.
+
+- Calling "Make" in the terminal will check the current directory for a "Makefile" 
+- If there is a "Makefile" in the directory, calling "Make" will execute the first found target in the "Makefile"
+- To execute a specific target, use the target's name after "calling "Make"
+

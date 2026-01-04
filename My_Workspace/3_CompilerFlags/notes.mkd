@@ -1,0 +1,14 @@
+# Compiler Flags
+
+# Variables
+Naming variables in Make follow the same naming conventions as programming languages.
+Because most variables are flags, so the Make case convention is screaming snake case. 
+
+Example:
+DEBUG_MODE = 1
+
+The value of a variable can be accessed using $(VAR_NAME)
+
+NOTE: Variables can only be strings
+NOTE: Single or double quotes for variable names or values have no meaning to Make
+NOTE: Default values can be overwritten in the command line argument

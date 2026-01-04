@@ -1,0 +1,16 @@
+# Wildcard Files
+With an increasing number of source files, more targets must be created. This is 
+redunant, so the code can be replaced using patterns.
+
+Using "$(wildcard pattern)" can be used to generate a list of files that match a 
+specified pattern at the time the make file is parsed. This can be used to explicitly request wildcard expasion in contexts where it doesn't happen automatically.
+
+# Patterns
+Define a generic way to build a class of files, rather than requiring an 
+explicit rule for every single file.
+
+- $@: the file name of the target
+- $<: the name of the first ependency
+- $^: the names of all prerequisites
+
+# 

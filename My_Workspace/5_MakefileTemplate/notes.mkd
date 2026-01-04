@@ -1,0 +1,31 @@
+# Project Templates
+src/     - source files
+include/ - header files
+
+NOTE: The Makefile resides in the project root directory. However,
+      the Makefile only works for the main directory, so it must be
+      updated.
+
+# Inlcude Directory Path Using Preprocessor Flags
+Add more directories where the compiler should look for header files using 
+an include directory path in the compiler call.
+
+# Build Directory
+Organize the build files and executables into a build directory
+
+NOTE: Make assumes the target name corresponds to a file name
+      that already exists or should be created
+
+      If you do not need a file for the target, the target must
+      be delcared a phony target.
+
+# All Target
+The "all" target should be the first target so it is the default target call. It should be the default goal that compiles the entire program or project.
+
+# Surpress CLI Output
+Use @ to surpress CLI output
+
+# ? Operator
+The ?= operator sets the variable value if it has not been set yet.
+This is good for any variable that is intended as input from the user.
+It also indicates that the variables can/should be touched by the user, whereas others should be untouched.

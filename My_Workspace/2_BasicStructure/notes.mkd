@@ -1,0 +1,7 @@
+# Basic Structure
+The Makefile needs to be updated to compile multiple files within the project
+directory. 
+
+# Prerequisites
+Execute targets prior to executing the specified target to fufill prerequisite
+requirements
